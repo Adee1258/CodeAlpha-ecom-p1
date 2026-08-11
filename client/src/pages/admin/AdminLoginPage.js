@@ -16,8 +16,8 @@ import './AdminLoginPage.css';
 
 // Hardcoded admin credentials — change these for production
 const ADMIN_CREDENTIALS = {
-  username: 'superadmin',
-  password: 'Admin@Ecom#2024',
+  username: 'admin',
+  password: 'admin123',
 };
 
 const AdminLoginPage = () => {
@@ -154,8 +154,8 @@ const AdminLoginPage = () => {
 
               {/* Credentials hint */}
               <div className="admin-login-hint">
-                <p>🔑 <strong>Username:</strong> superadmin</p>
-                <p>🔑 <strong>Password:</strong> Admin@Ecom#2024</p>
+                <p>🔑 <strong>Username:</strong> admin</p>
+                <p>🔑 <strong>Password:</strong> admin123</p>
               </div>
 
               {error && (
